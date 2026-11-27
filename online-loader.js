@@ -1,0 +1,2 @@
+'use strict';
+(()=>{function fail(){const app=document.getElementById('app');if(!app)return;app.innerHTML='<section class="empty"><h1>题库还没有加载完成</h1><p>请检查网络连接，然后刷新页面重试。若持续出现，请把当前网址和截图反馈给负责人。</p><button class="btn primary" id="reload-online">刷新页面</button></section>';document.getElementById('reload-online').addEventListener('click',()=>location.reload());}window.addEventListener('error',e=>{if(e.target instanceof HTMLScriptElement)fail();},true);window.addEventListener('DOMContentLoaded',()=>{if(!window.RULE_LAB||!window.QuizCore)fail();});})();
